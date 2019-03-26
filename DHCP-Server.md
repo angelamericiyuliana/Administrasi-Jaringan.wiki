@@ -4,7 +4,7 @@ apt-get install isc-dhcp-server
 
 -> Sesudah itu ketikan nano /etc/default/isc-dhcp-server lalu ubah interface dibagian paling bawah seperti dibawah
 
-# Path to dhcpd's PID file (default: /var/run/dhcpd.pid). #DHCPD_PID=/var/run/dhcpd.pid
+#Path to dhcpd's PID file (default: /var/run/dhcpd.pid). #DHCPD_PID=/var/run/dhcpd.pid
 
    `# Additional options to start dhcpd with.`
    `#       Don't use options -cf or -pf here; use DHCPD_CONF/ DHCPD_PID instead`
@@ -17,7 +17,7 @@ apt-get install isc-dhcp-server
 
 -> Lalu ctrl+w ketikan authoritative lalu Enter sesudah itu hapus # -> Lalu ctrl+w ketikan internal subnet lalu Enter sesudah itu sesuaikan konfigurasinya seperti dibawah
 
-# A slightly different configuration for an internal subnet. subnet 192.168.5.0 netmask 255.255.255.0 { range 192.168.5.10 192.168.5.30; option domain-name-servers 192.168.5.5; option domain-name "bem.poltektedc.org"; option routers 192.168.5.5; option broadcast-address 192.168.5.255; default-lease-time 600; max-lease-time 7200; }
+#A slightly different configuration for an internal subnet. subnet 192.168.5.0 netmask 255.255.255.0 { range 192.168.5.10 192.168.5.30; option domain-name-servers 192.168.5.5; option domain-name "bem.poltektedc.org"; option routers 192.168.5.5; option broadcast-address 192.168.5.255; default-lease-time 600; max-lease-time 7200; }
 
 Subnet adalah Ip Network Server
 
